@@ -16,7 +16,7 @@ def main(first_normal_dir: Path, second_normal_dir: Path):
     for idx, (first_path, second_path) in enumerate(
         zip(first_normal_glob, second_normal_glob)
     ):
-        rr.set_time_sequence("idx", idx)
+        rr.set_time("idx", sequence=idx)
         first_normal = np.array(Image.open(first_path), dtype="uint8")[..., :3]
         second_normal = np.array(Image.open(second_path), dtype="uint8")[..., :3]
         rr.log("first_normal", rr.Image(first_normal))
