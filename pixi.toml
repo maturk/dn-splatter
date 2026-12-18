@@ -50,12 +50,12 @@ torchvision = {version = ">=0.17.0,<0.18", channel="pytorch"}
 gcc = "11.*"
 gxx = ">=11.4.0,<11.5"
 pyarrow = ">=18.0.0"
+rerun-sdk = ">=0.47.0,<0.48"
 numpy = ">=1.26.0,<2"
 
 [pypi-dependencies]
 nerfstudio = { git = "https://github.com/nerfstudio-project/nerfstudio.git", rev = "a64026f8db23a4233327a1d0303e6082bf5b9805" }
 dn-splatter = { path = ".", editable = true}
-rerun-sdk = { version = ">=0.46.0,<0.47", extras = ["numpy1"] }
 
 [system-requirements]
 libc = { family="glibc", version="2.30" }
